@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina Spa & Salon | Transcend Your Beauty</title>
+    <link rel="stylesheet" href="./src/beauty-salon.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Jost:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="beauty-header">
+        <nav class="container">
+            <div class="logo">Lumina<span>Spa & Salon</span></div>
+            <ul class="nav-links">
+                <li><a href="#philosophy">Philosophy</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#team">Specialists</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+            <a href="#booking" class="nav-booking-btn">Book Appointment</a>
+            <button class="hamburger" id="beauty-hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav-overlay" id="beauty-mobile-nav">
+        <button class="mobile-nav-close" id="beauty-nav-close" aria-label="Close menu">&times;</button>
+        <ul>
+            <li><a href="#philosophy">Philosophy</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#team">Specialists</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#booking" class="mobile-nav-cta">Book Appointment</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-tag">A Sanctuary for the Soul</span>
+                <h1>Elegance Defined.<br>Beauty Rediscovered.</h1>
+                <p>Indulge in a curated experience designed to rejuvenate your spirit and enhance your natural glow with
+                    our bespoke treatments.</p>
+                <div class="hero-btns">
+                    <a href="#booking" class="booking-btn">Experience Lumina</a>
+                    <a href="#services" class="outline-btn">View Services</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="highlight-bar">
+            <div class="container">
+                <div class="vibe-grid">
+                    <div class="vibe-item">
+                        <span class="vibe-val">10k+</span>
+                        <span class="vibe-label">Glowing Clients</span>
+                    </div>
+                    <div class="vibe-item">
+                        <span class="vibe-val">100%</span>
+                        <span class="vibe-label">Organic Products</span>
+                    </div>
+                    <div class="vibe-item">
+                        <span class="vibe-val">12+</span>
+                        <span class="vibe-label">Award Winning Specialists</span>
+                    </div>
+                    <div class="vibe-item">
+                        <span class="vibe-val">5★</span>
+                        <span class="vibe-label">Sanctuary Rating</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="philosophy" class="philosophy-section container">
+            <div class="philosophy-grid">
+                <div class="philosophy-text">
+                    <span class="sec-label">Our Philosophy</span>
+                    <h2>Where Wellness Meets Artistry</h2>
+                    <p>At Lumina, we believe beauty is more than skin deep. It's an expression of your inner vitality.
+                        Our philosophy centers on holistic rejuvenation, combining time-honored techniques with modern
+                        botanical science.</p>
+                    <div class="phil-features">
+                        <div class="feat">
+                            <i data-lucide="leaf"></i>
+                            <div>
+                                <h4>Ethical Beauty</h4>
+                                <p>We only use sustainably sourced, cruelty-free products.</p>
+                            </div>
+                        </div>
+                        <div class="feat">
+                            <i data-lucide="heart"></i>
+                            <div>
+                                <h4>Personalized Care</h4>
+                                <p>Every treatment is tailored to your unique skin and hair needs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="philosophy-image">
+                    <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&q=80&w=800"
+                        alt="Serene Spa Environment">
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <span>Bespoke Offerings</span>
+                    <h2>Signature Services</h2>
+                </div>
+                <div class="service-grid">
+                    <div class="service-item">
+                        <div class="image-wrapper"><img
+                                src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=600"
+                                alt="Hair Styling"></div>
+                        <h3>Artisanal Hair Styling</h3>
+                        <p>Precision cuts, balayage, and restorative treatments by master stylists.</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="image-wrapper"><img
+                                src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=600"
+                                alt="Spa Treatments"></div>
+                        <h3>Holistic Spa Rituals</h3>
+                        <p>Escape into tranquility with deep tissue massage and hydrotherapy.</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="image-wrapper"><img
+                                src="https://images.unsplash.com/photo-1512290923902-8a9f81dc2069?auto=format&fit=crop&q=80&w=600"
+                                alt="Skin Care"></div>
+                        <h3>Lumina Skincare</h3>
+                        <p>Oxygen facials and vitamin infusions for a luminous, youthful glow.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing-section container">
+            <div class="section-header">
+                <span>The Menu</span>
+                <h2>Luxury Selection</h2>
+            </div>
+            <div class="pricing-menu">
+                <div class="price-cat">
+                    <h3>Hair Artistry</h3>
+                    <ul>
+                        <li><span>Signature Cut & Style</span> <span>$120+</span></li>
+                        <li><span>Bespoke Color / Balayage</span> <span>$250+</span></li>
+                        <li><span>Restorative Keratin Ritual</span> <span>$300+</span></li>
+                    </ul>
+                </div>
+                <div class="price-cat">
+                    <h3>Skin & Face</h3>
+                    <ul>
+                        <li><span>Lumina Radiance Facial</span> <span>$180+</span></li>
+                        <li><span>Gold Leaf Rejuvenation</span> <span>$350+</span></li>
+                        <li><span>Deep Sea Mud Infusion</span> <span>$150+</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="team-section container">
+            <div class="section-header">
+                <span>The Artisans</span>
+                <h2>Meet the Specialists</h2>
+            </div>
+            <div class="specialist-grid">
+                <div class="specialist-card">
+                    <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&q=80&w=600"
+                        alt="Master Stylist">
+                    <div class="spec-info">
+                        <h3>Elena Voda</h3>
+                        <span>Creative Director / Master Stylist</span>
+                    </div>
+                </div>
+                <div class="specialist-card">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=600"
+                        alt="Lead Esthetician">
+                    <div class="spec-info">
+                        <h3>Julian Thorne</h3>
+                        <span>Lead Medical Esthetician</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section container">
+            <div class="section-header">
+                <span>Recent Work</span>
+                <h2>The Gallery</h2>
+            </div>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hair">Hair</button>
+                <button class="filter-btn" data-filter="spa">Spa</button>
+                <button class="filter-btn" data-filter="skin">Skin</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item hair"><img
+                        src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=600">
+                </div>
+                <div class="gallery-item skin"><img
+                        src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=600">
+                </div>
+                <div class="gallery-item spa"><img
+                        src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=600">
+                </div>
+                <div class="gallery-item hair"><img
+                        src="https://images.unsplash.com/photo-1559599104-304bc32c3735?auto=format&fit=crop&q=80&w=600">
+                </div>
+                <div class="gallery-item skin"><img
+                        src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80&w=600">
+                </div>
+                <div class="gallery-item spa"><img
+                        src="https://images.unsplash.com/photo-1519735771947-3ef96b274c12?auto=format&fit=crop&q=80&w=600">
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="booking-section">
+            <div class="container booking-container">
+                <div class="booking-info">
+                    <span class="sec-label">Ready for Bliss?</span>
+                    <h2>Begin Your Journey with Lumina</h2>
+                    <p>Walk-ins are welcome, but appointments are recommended for the full Lumina experience. Reserve
+                        your sanctuary today.</p>
+                    <div class="hours">
+                        <p><strong>Tue - Fri:</strong> 10:00 - 20:00</p>
+                        <p><strong>Sat:</strong> 09:00 - 18:00</p>
+                    </div>
+                </div>
+                <div class="booking-cta">
+                    <a href="#" class="primary-btn">Schedule Appointment</a>
+                    <a href="tel:+123456789" class="secondary-btn">Call +1 (234) 567-890</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="beauty-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">Lumina</div>
+                <p>A destination for luxury wellness and artisanal beauty. Rejuvenating souls since 2018.</p>
+            </div>
+            <div class="footer-nav">
+                <h4>Sanctuary</h4>
+                <ul>
+                    <li><a href="#philosophy">Our Story</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#team">Artisans</a></li>
+                    <li><a href="#booking">Contact</a></li>
+                </ul>
+            </div>
+            <div class="socials">
+                <h4>Follow</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Youtube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumina Spa & Salon. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="./src/beauty-salon.js"></script>
+    <script>
+        const hamburger = document.getElementById('beauty-hamburger');
+        const mobileNav = document.getElementById('beauty-mobile-nav');
+        const navClose = document.getElementById('beauty-nav-close');
+        hamburger.addEventListener('click', () => mobileNav.classList.add('open'));
+        navClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+        mobileNav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileNav.classList.remove('open'));
+        });
+    </script>
+</body>
+
+</html>
